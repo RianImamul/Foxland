@@ -1,0 +1,33 @@
+Asset :
+https://assetstore.unity.com/packages/2d/characters/sunny-land-103349
+
+Icon :
+https://dribbble.com/shots/6855243-Snow-Fox
+
+Tutorial :
+- How to make a 2D Game in Unity
+https://www.youtube.com/watch?v=on9nwbZngyw
+
+- 2D Movement in Unity (Tutorial)
+https://www.youtube.com/watch?v=dwcT-Dch0bA
+
+- 2D Animation in Unity (Tutorial)
+https://www.youtube.com/watch?v=hkaysu1Z-N8
+
+- 2D Camera in Unity (Cinemachine Tutorial)
+https://www.youtube.com/watch?v=2jTY11Am0Ig
+
+- How to create a lives counter (health bar) in 2D Unity game
+https://www.youtube.com/watch?v=LsUiJItfzxU
+
+- WINNING LEVELS
+https://www.youtube.com/watch?v=Iv7A8TzreY4
+
+- Unity - How to destroy a Gameobject with delay
+https://www.youtube.com/watch?v=5cU7QIy7xZI
+
+- Unity3D - Change Where You Restart After Falling
+https://www.youtube.com/watch?v=JhnZDapRfcI
+
+- Mini Unity Tutorial - How To Make A Collectable And Scoring System In C#
+https://www.youtube.com/watch?v=D0lx90n0s-4
